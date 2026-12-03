@@ -1,5 +1,3 @@
-## Dokumentasi Aplikasi & Backend
-
 ### 1. Tampilan Aplikasi Android
 
 #### a. Menampilkan, Menambah & Detail Data
